@@ -10,6 +10,7 @@ import Tickets from './pages/Tickets'
 import Analytics from './pages/Analytics'
 import FutureSolutions from './pages/FutureSolutions'
 import ProtectedRoute from './components/ProtectedRoute'
+import WebsiteChatbot from './components/Chatbot/WebsiteChatbot'
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
         <Route path="/future-solutions" element={<ProtectedRoute><FutureSolutions /></ProtectedRoute>} />
         <Route path="/" element={<Navigate to="/login" replace />} />
       </Routes>
+      <WebsiteChatbot />
     </Router>
   )
 }
