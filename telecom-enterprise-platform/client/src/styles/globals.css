@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply selection:bg-telecom-glow selection:text-telecom-dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-telecom-darker text-gray-100;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-telecom-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-telecom-neon rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-telecom-glow;
+}
+
+/* Glassmorphism */
+.glass {
+  @apply backdrop-blur-md bg-white/10 border border-white/20;
+}
+
+.glass-dark {
+  @apply backdrop-blur-md bg-black/30 border border-white/10;
+}
+
+/* Glow effects */
+.glow-effect {
+  @apply shadow-glow;
+}
+
+.glow-neon {
+  @apply shadow-glow-neon;
+}
+
+/* Gradient text */
+.gradient-text {
+  @apply bg-gradient-to-r from-telecom-neon to-telecom-glow bg-clip-text text-transparent;
+}
+
+/* Network animation */
+@keyframes networkPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.network-pulse {
+  animation: networkPulse 2s ease-in-out infinite;
+}
